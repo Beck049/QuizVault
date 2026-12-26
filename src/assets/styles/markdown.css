@@ -1,0 +1,172 @@
+.markdown {
+  min-width: 0;
+  color: var(--body-ink);
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+.markdown p,
+.markdown ul,
+.markdown ol,
+.markdown blockquote,
+.markdown pre,
+.markdown .table-scroll {
+  margin: 0.85em 0;
+}
+.markdown :is(h1, h2, h3, h4, h5, h6) {
+  margin: 1.15em 0 0.45em;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.markdown h1 {
+  font-size: 1.62em;
+}
+.markdown h2 {
+  font-size: 1.37em;
+}
+.markdown h3 {
+  font-size: 1.17em;
+}
+.markdown ul,
+.markdown ol {
+  padding-inline-start: 1.6em;
+}
+.markdown blockquote {
+  padding: 0.15rem 0.85rem;
+  border-inline-start: 3px solid var(--accent-border);
+  background: var(--accent-surface);
+}
+.markdown hr {
+  border: 0;
+  border-top: 1px solid var(--border-strong);
+  margin-block: 1.4rem;
+}
+.markdown a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.markdown img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 7px;
+}
+.markdown code {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.89em;
+  border-radius: 4px;
+  padding: 0.12em 0.35em;
+  background: var(--surface-muted);
+}
+.markdown pre,
+.markdown .table-scroll,
+.markdown .katex-display,
+.markdown .katex:not(.katex-display .katex) {
+  max-width: 100%;
+  overflow: auto hidden;
+}
+.markdown pre {
+  padding: 0.85em 1em;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--background);
+  line-height: 1.55;
+}
+.markdown pre code {
+  padding: 0;
+  background: transparent;
+  white-space: pre;
+  overflow-wrap: normal;
+}
+.markdown .table-scroll {
+  width: fit-content;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+.markdown table {
+  border-collapse: collapse;
+  overflow-wrap: normal;
+}
+.markdown th,
+.markdown td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.44em 0.7em;
+}
+.markdown th {
+  background: var(--surface-muted);
+}
+.markdown .katex-display {
+  padding-block: 5px;
+}
+.markdown .katex:not(.katex-display .katex) {
+  display: inline-block;
+  vertical-align: middle;
+  padding-block: 0.12em;
+}
+.markdown .katex {
+  overflow-wrap: normal;
+}
+
+/* Override the light syntax palette only when the site uses a dark theme. */
+[data-theme='dark']
+  .markdown
+  :is(
+    .hljs-keyword,
+    .hljs-doctag,
+    .hljs-template-tag,
+    .hljs-template-variable,
+    .hljs-type,
+    .hljs-variable.language_
+  ) {
+  color: #ffa7a3;
+}
+[data-theme='dark'] .markdown .hljs-title {
+  color: #d9bbff;
+}
+[data-theme='dark']
+  .markdown
+  :is(
+    .hljs-attr,
+    .hljs-attribute,
+    .hljs-literal,
+    .hljs-meta,
+    .hljs-number,
+    .hljs-operator,
+    .hljs-variable,
+    .hljs-selector-attr,
+    .hljs-selector-class,
+    .hljs-selector-id,
+    .hljs-section
+  ) {
+  color: #9abfff;
+}
+[data-theme='dark'] .markdown :is(.hljs-string, .hljs-regexp) {
+  color: #a3d9ff;
+}
+[data-theme='dark'] .markdown :is(.hljs-built_in, .hljs-symbol, .hljs-bullet) {
+  color: #ffc38c;
+}
+[data-theme='dark'] .markdown :is(.hljs-comment, .hljs-code, .hljs-formula) {
+  color: var(--secondary);
+}
+[data-theme='dark']
+  .markdown
+  :is(.hljs-name, .hljs-quote, .hljs-selector-tag, .hljs-selector-pseudo) {
+  color: var(--success-ink);
+}
+[data-theme='dark'] .markdown :is(.hljs-subst, .hljs-emphasis, .hljs-strong) {
+  color: var(--body-ink);
+}
+[data-theme='dark'] .markdown .hljs-addition {
+  color: var(--success-ink);
+  background: var(--success-surface);
+}
+[data-theme='dark'] .markdown .hljs-deletion {
+  color: var(--error-ink);
+  background: var(--error-surface);
+}

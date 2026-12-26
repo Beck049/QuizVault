@@ -1,0 +1,77 @@
+:root {
+  color-scheme: light;
+  --background: #f8fafc;
+  --surface: #fff;
+  --surface-muted: #f1f5f9;
+  --surface-loading: #e9eff7;
+  --ink: #0f172a;
+  --body-ink: #1e293b;
+  --muted-strong: #475569;
+  --secondary: #64748b;
+  --border: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-active: #1e40af;
+  --accent-ink: #1d4ed8;
+  --accent-surface: #eff6ff;
+  --accent-surface-strong: #dbeafe;
+  --accent-border: #bfdbfe;
+  --success-surface: #f0fdf4;
+  --success-border: #bbf7d0;
+  --success-ink: #166534;
+  --error-surface: #fff7f7;
+  --error-border: #fecaca;
+  --error-ink: #b91c1c;
+  --hero-background:
+    radial-gradient(ellipse at 14% 27%, rgb(191 219 254 / 50%), transparent 49%),
+    radial-gradient(ellipse at 88% 76%, rgb(199 210 254 / 40%), transparent 43%),
+    linear-gradient(150deg, #f0f6ff 0%, #f8fbff 51%, #edf4ff 100%);
+  --hero-dots: #91b4e9;
+  --paper-background: linear-gradient(150deg, #fff, #f7faff);
+  --paper-back: #e4edff;
+  --paper-rule: #e1eafa;
+  --paper-accent: #a8c5fa;
+  --exam-heading-background: linear-gradient(130deg, #f0f6ff, var(--surface) 73%);
+  --shadow: 0 2px 5px rgb(15 23 42 / 4%);
+  --shadow-float: 0 8px 28px rgb(15 23 42 / 13%);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --background: #0b1220;
+  --surface: #151e2e;
+  --surface-muted: #202c41;
+  --surface-loading: #243248;
+  --ink: #edf3fc;
+  --body-ink: #dbe6f5;
+  --muted-strong: #b8c7dd;
+  --secondary: #a2b3ca;
+  --border: #2b3a50;
+  --border-strong: #46566e;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-active: #1e40af;
+  --accent-ink: #9abfff;
+  --accent-surface: #1b2b48;
+  --accent-surface-strong: #263f66;
+  --accent-border: #3a5681;
+  --success-surface: #102820;
+  --success-border: #285b46;
+  --success-ink: #95e0b7;
+  --error-surface: #301c26;
+  --error-border: #693a48;
+  --error-ink: #ffabb2;
+  --hero-background:
+    radial-gradient(ellipse at 14% 27%, rgb(37 81 153 / 35%), transparent 53%),
+    radial-gradient(ellipse at 88% 76%, rgb(76 69 155 / 24%), transparent 51%),
+    linear-gradient(150deg, #112139 0%, #0b1220 51%, #131c35 100%);
+  --hero-dots: #6389c4;
+  --paper-background: linear-gradient(150deg, #203552, #16243c);
+  --paper-back: #182843;
+  --paper-rule: #334c71;
+  --paper-accent: #587cba;
+  --exam-heading-background: linear-gradient(130deg, #1b2b48, var(--surface) 73%);
+  --shadow: 0 2px 5px rgb(0 0 0 / 17%);
+  --shadow-float: 0 8px 28px rgb(0 0 0 / 38%);
+}
